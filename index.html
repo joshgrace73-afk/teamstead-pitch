@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Teamstead · Pitch</title>
+<meta name="description" content="Teamstead: more than HR. Your people, operations and finances, in one place. Made in Accra.">
+<meta property="og:title" content="Teamstead · Pitch">
+<meta property="og:description" content="More than HR. Your people, operations and finances, in one place.">
+<meta property="og:image" content="img/dashboard.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400..800&family=DM+Sans:wght@400..700&display=swap">
+<style>
+/* Slide defaults (as the deck editor sets them), before the deck's own styles. */
+section, section * { box-sizing: border-box; }
+section h1, section h2, section h3, section p { margin: 0; }
+section p { font-size: 32px; }
+section h1 { font-size: 96px; } section h2 { font-size: 64px; } section h3 { font-size: 44px; }
+x-icon { display: inline-block; flex-shrink: 0; }
+x-icon svg { width: 100%; height: 100%; display: block; }
+x-shape { display: block; border-radius: 50%; }
+aside { display: none; }
+</style>
+<link rel="stylesheet" href="deck.css">
+<style>
+/* Player */
+html, body { margin: 0; height: 100%; background: #0b0a14; overflow: hidden; }
+body { -webkit-tap-highlight-color: transparent; }
+#stage { position: fixed; left: 50%; top: 50%; width: 1920px; height: 1080px; transform-origin: 0 0; }
+#stage > section { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; display: none; }
+#stage > section.on { display: flex; }
+#stage > section[style*="flex-direction:row"].on { display: flex; }
+.bar { position: fixed; left: 0; right: 0; bottom: 0; height: 4px; background: rgba(255,255,255,.08); z-index: 10; }
+.bar i { display: block; height: 100%; width: 0; background: #ffc736; transition: width .4s ease; }
+.hud { position: fixed; right: 14px; bottom: 14px; z-index: 11; display: flex; gap: 8px; align-items: center; font: 600 13px "DM Sans", system-ui, sans-serif; color: rgba(255,255,255,.75); opacity: 0; transition: opacity .3s; }
+body:hover .hud, .hud:focus-within { opacity: 1; }
+.hud button { font: inherit; color: #fff; background: rgba(255,255,255,.12); border: 0; border-radius: 10px; padding: 8px 12px; cursor: pointer; }
+.hud button:hover { background: rgba(255,255,255,.22); }
+.hud button:focus-visible { outline: 2px solid #ffc736; outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { #stage * { animation: none !important; transition: none !important; } }
+</style>
+</head>
+<body>
+<div id="stage">
+<section id="cover" class="cobalt" data-transition="fade">
+<div class="cv-glow pop" style="--i:0"><x-shape kind="ellipse"></x-shape></div>
+<div class="cv-sun pop" style="--i:6"><x-shape kind="ellipse"></x-shape></div>
+<img class="cv-desk" src="img/dashboard.png" alt="Teamstead dashboard for a sample company: who signed in today, late arrivals, profiles complete, weekly reports, attendance chart, people who need attention, onboarding, finances and team reports">
+<img class="cv-phone rise" style="--i:4" src="img/phone-signin.png" alt="Teamstead on an employee's phone: signed in on time at 7:58 am, with their documents on file">
+<div class="cv-left">
+<p class="tag rise" style="--i:0">PEOPLE AND OPERATIONS · MADE IN ACCRA</p>
+<div class="cv-lockup rise" style="--i:1">
+<svg class="cv-mark" width="104" height="104" viewBox="0 0 40 40" aria-label="Teamstead logo: a roof over three people"><rect width="40" height="40" rx="12" fill="#fbf4e8"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#2b3be5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#2b3be5"/></svg>
+<h1 class="cv-name">Teamstead</h1>
+</div>
+<p class="cv-hook rise" style="--i:2">More than HR.</p>
+<p class="cv-sub rise" style="--i:3">Your people, operations and finances, in one place.</p>
+<div class="cv-pills">
+<p class="cv-pill pop" style="--i:5">People</p>
+<p class="cv-pill pop" style="--i:6">Operations</p>
+<p class="cv-pill pop" style="--i:7">Finance</p>
+</div>
+<p class="cover-contact rise" style="--i:8">Kode Canvas 0268083164 nketsiahjoshua7@gmail.com</p>
+</div>
+<aside>Open with the one line: Teamstead is more than HR. It keeps your people, their documents and attendance, your team reports and your finances in one place, and staff fill in their own details from their phones. HR is where most clients start; the rest is why they stay. Behind you is the product: the manager’s dashboard and what an employee sees on their phone each morning. The company and names on the screens are samples.</aside>
+</section>
+<section id="problem">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#2b3be5"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#fbf4e8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#fbf4e8"/></svg>
+<p class="tag rise" style="--i:0">THE PROBLEM</p>
+<h2 class="big rise" style="--i:1">Where are your staff records <span class="hl-coral">right now?</span></h2>
+<div class="prob-body">
+<div class="prob-num">
+<p class="prob-five n">5</p>
+<p class="prob-cap rise" style="--i:4">different places, and none of them talk to each other.</p>
+</div>
+<div class="stickers">
+<p class="sticker st1">Filing cabinets</p>
+<p class="sticker st2">WhatsApp chats</p>
+<p class="sticker st3">Excel sheets</p>
+<p class="sticker st4">Paper registers</p>
+<p class="sticker st5">Email inboxes</p>
+</div>
+</div>
+<aside>Ask the room: where is your newest employee’s Ghana Card copy right now? For most businesses the honest answer is a drawer, a WhatsApp chat or someone’s inbox. CVs and IDs get lost, onboarding runs on memory, and absence is noticed too late. Five places, and nobody has the full picture.</aside>
+</section>
+<section id="before-after" style="padding:0px; flex-direction:row">
+<div class="split">
+<div class="half half-before">
+<p class="tag rise" style="--i:0">ONBOARDING TODAY</p>
+<h2 class="half-title rise" style="--i:1">Five chases.</h2>
+<div class="chase in-left" style="--i:2"><x-icon name="Warning"></x-icon><p class="chase-text">Ask for their CV on WhatsApp</p></div>
+<div class="chase in-left" style="--i:3"><x-icon name="Warning"></x-icon><p class="chase-text">Photocopy their Ghana Card</p></div>
+<div class="chase in-left" style="--i:4"><x-icon name="Warning"></x-icon><p class="chase-text">Chase SSNIT and bank details</p></div>
+<div class="chase in-left" style="--i:5"><x-icon name="Warning"></x-icon><p class="chase-text">File it all in a cabinet</p></div>
+<div class="chase in-left" style="--i:6"><x-icon name="Warning"></x-icon><p class="chase-text">Hope nothing is missing</p></div>
+</div>
+<div class="half half-after fragment">
+<svg class="brandmark brandmark-half" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#fbf4e8"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#2b3be5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#2b3be5"/></svg>
+<p class="tag rise" style="--i:4">WITH TEAMSTEAD</p>
+<h2 class="half-title rise" style="--i:5">One <span class="hl-sun">invite.</span></h2>
+<div class="win in-right" style="--i:6"><div class="win-dot"><x-icon name="Check"></x-icon></div><p class="win-text">Invite them by SMS or email</p></div>
+<div class="win in-right" style="--i:7"><div class="win-dot"><x-icon name="Check"></x-icon></div><p class="win-text">They fill their own profile</p></div>
+<div class="win in-right" style="--i:8"><div class="win-dot"><x-icon name="Check"></x-icon></div><p class="win-text">Documents named automatically</p></div>
+<div class="win in-right" style="--i:9"><div class="win-dot"><x-icon name="Check"></x-icon></div><p class="win-text">HR approves in one tap</p></div>
+<div class="win in-right" style="--i:10"><div class="win-dot"><x-icon name="Check"></x-icon></div><p class="win-text">The checklist shows what’s left</p></div>
+</div>
+</div>
+<aside>Click to reveal the right side once you’ve walked through today’s five chases. Walk through the left side slowly; every HR person recognises it. Then the right: the employee does the typing, the system does the filing, and HR only approves. Nothing depends on someone remembering.</aside>
+</section>
+<section id="solution" class="ink">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#fbf4e8"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#2b3be5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#2b3be5"/></svg>
+<p class="tag rise" style="--i:0">THE SOLUTION</p>
+<h2 class="journey-head rise" style="--i:1">From the day they’re hired <span class="hl-sun">to every day they work.</span></h2>
+<div class="journey">
+<svg class="journey-line fade" style="--i:2" width="1664" height="230" viewBox="0 0 1664 230" aria-label="A curving line joining the six stages of an employee’s journey"><path d="M139 180 C 230 180, 325 70, 416 70 S 602 180, 693 180 S 879 70, 970 70 S 1156 180, 1248 180 S 1434 70, 1525 70" fill="none" stroke="#4453f0" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 22"></path></svg>
+<div class="node nd1 pop" style="--i:3"><x-icon name="Users"></x-icon></div>
+<div class="node nd2 pop" style="--i:4"><x-icon name="Verified"></x-icon></div>
+<div class="node nd3 pop" style="--i:5"><x-icon name="Lock"></x-icon></div>
+<div class="node nd4 pop" style="--i:6"><x-icon name="Check"></x-icon></div>
+<div class="node nd5 pop" style="--i:7"><x-icon name="Clock"></x-icon></div>
+<div class="node nd6 pop" style="--i:8"><x-icon name="Chart"></x-icon></div>
+<div class="traveller"></div>
+</div>
+<div class="stops">
+<p class="stop fade" style="--i:3">Hired</p>
+<p class="stop fade" style="--i:4">Profile</p>
+<p class="stop fade" style="--i:5">Documents</p>
+<p class="stop fade" style="--i:6">Onboarding</p>
+<p class="stop fade" style="--i:7">Daily sign-in</p>
+<p class="stop fade" style="--i:8">Reports</p>
+</div>
+<aside>This is the whole product in one picture. One record per person, started on day one and added to every working day. It works on any phone, with nothing to install, and it’s branded as the client’s own system.</aside>
+</section>
+<section id="features">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#2b3be5"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#fbf4e8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#fbf4e8"/></svg>
+<p class="tag rise" style="--i:0">WHAT YOU GET</p>
+<h2 class="big rise" style="--i:1">More than HR.</h2>
+<div class="bento">
+<div class="tile t-cobalt wide pop" style="--i:2">
+<div class="chip-icon"><x-icon name="Users"></x-icon></div>
+<h3 class="tile-name">Self-service profiles</h3>
+<p class="tile-body">Staff fill in their own details. HR approves every change.</p>
+<div class="fields"><p class="field">Ghana Card</p><p class="field">SSNIT</p><p class="field">TIN</p><p class="field">Next of kin</p><p class="field">Bank</p></div>
+</div>
+<div class="tile t-coral pop" style="--i:3">
+<div class="chip-icon"><x-icon name="Lock"></x-icon></div>
+<h3 class="tile-name">Document vault</h3>
+<p class="tile-body">Every file named one way.</p>
+</div>
+<div class="tile t-sun pop" style="--i:4">
+<div class="chip-icon"><x-icon name="CheckCircle"></x-icon></div>
+<h3 class="tile-name">Onboarding</h3>
+<p class="tile-body">Checklists until done.</p>
+</div>
+<div class="tile t-ink pop" style="--i:5">
+<div class="chip-icon"><x-icon name="Clock"></x-icon></div>
+<h3 class="tile-name">Daily sign-in</h3>
+<p class="tile-body">Who came, who was late.</p>
+</div>
+<div class="tile t-cream pop" style="--i:6">
+<div class="chip-icon"><x-icon name="Chat"></x-icon></div>
+<h3 class="tile-name">Team reports</h3>
+<p class="tile-body">From the phone, by PIN.</p>
+</div>
+<div class="tile t-cobalt wide pop" style="--i:7">
+<div class="chip-icon"><x-icon name="Chart"></x-icon></div>
+<h3 class="tile-name">Finance and one-click reports</h3>
+<p class="tile-body">Income, expenses, budgets and petty cash, plus branded PDF and Excel reports.</p>
+</div>
+</div>
+<aside>Say it plainly: HR is the start, not the whole thing. Profiles, documents and onboarding run HR; sign-in, team reports and finance run the day-to-day operations. Don’t read all six. Pick the two that hit this client hardest. For a company with field staff, lead with daily sign-in and team reports; for an office-heavy business, profiles and the document vault. Mention that access is by role: CVs and IDs are visible to HR only.</aside>
+</section>
+<section id="tour">
+<p class="tour-sample fade" style="--i:4">SAMPLE COMPANY DATA</p>
+<p class="tag rise" style="--i:0">A LOOK INSIDE</p>
+<h2 class="big tour-title rise" style="--i:1">See it in <span class="hl-coral">action.</span></h2>
+<div class="tour-row">
+<img class="tour-desk rise" style="--i:2" src="img/dashboard.png" alt="Teamstead dashboard for a sample company: 42 of 45 signed in today, late arrivals, profiles complete, weekly reports in, a week of attendance as a bar chart, people who need attention, onboarding progress, December finances and team reports">
+<img class="tour-phone rise" style="--i:3" src="img/phone-signin.png" alt="An employee's phone after signing in on time at 7:58 am, with a 12-day streak, their Ghana Card, SSNIT number and CV on file and their contract still to upload">
+<img class="tour-phone rise" style="--i:4" src="img/phone-report.png" alt="A team leader's weekly field sales report, marked Sent: 7 of 8 on the road, 23 clients visited, GHS 18.4k in orders, two new leads and a note">
+</div>
+<aside>This is what managers and staff actually use. Left: the dashboard an HR or operations manager opens each morning: who’s in, who’s late, missing documents, new hires, finances and team reports, all on one screen. Middle: what an employee sees after signing in, with their own record and what’s still missing. Right: a team leader’s weekly report, sent from the phone. The company and names are samples; in a demo, show the live system.</aside>
+</section>
+<section id="local" class="sun">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#2b3be5"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#fbf4e8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#fbf4e8"/></svg>
+<div class="ghana">
+<div class="ghana-left">
+<p class="tag rise" style="--i:0">WHY TEAMSTEAD</p>
+<h2 class="ghana-title rise" style="--i:1">Made for Ghana.</h2>
+<div class="points">
+<p class="point pop" style="--i:3">Ghana Card, SSNIT and TIN built in</p>
+<p class="point pop" style="--i:4">Works on any phone</p>
+<p class="point pop" style="--i:5">SMS and WhatsApp reminders</p>
+<p class="point pop" style="--i:6">Priced in cedis</p>
+<p class="point pop" style="--i:7">Support here, by phone</p>
+</div>
+</div>
+<div class="record">
+<div class="rec-head">
+<p class="rec-avatar">AM</p>
+<div><p class="rec-name">Abena Mensah</p><p class="rec-role">Field Sales · Tema branch</p></div>
+</div>
+<div class="rec-row"><p class="rec-key">Ghana Card</p><p class="rec-val">GHA-•••••••••-•</p></div>
+<div class="rec-row"><p class="rec-key">SSNIT</p><p class="rec-val">•••••••••••••</p></div>
+<div class="rec-row"><p class="rec-key">Next of kin</p><p class="rec-val">Kofi Mensah</p></div>
+<div class="rec-row"><p class="rec-key">CV</p><p class="rec-val">MENSAH_Abena_CV.pdf</p></div>
+<div class="rec-row"><p class="rec-key">Signed in today</p><p class="rec-val">7:58 am</p></div>
+</div>
+</div>
+<aside>This is what separates us from foreign HR software. The record on the right is what HR sees for one person: the documents a Ghanaian business already collects, kept in one place. The person and numbers are examples. Everything fits how a business here already runs: the documents, the phones, and WhatsApp.</aside>
+</section>
+<section id="market">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#2b3be5"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#fbf4e8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#fbf4e8"/></svg>
+<p class="tag rise" style="--i:0">WHO BUYS FIRST</p>
+<h2 class="big rise" style="--i:1">Built for <span class="hl-coral">20 to 500</span> staff.</h2>
+<div class="segs">
+<div class="seg rise" style="--i:2"><div class="seg-icon"><x-icon name="Home"></x-icon></div><h3 class="seg-name">Growing SMEs</h3><p class="seg-body">Leaving cabinets and WhatsApp behind.</p></div>
+<div class="seg rise" style="--i:3"><div class="seg-icon"><x-icon name="Globe"></x-icon></div><h3 class="seg-name">Field and branch teams</h3><p class="seg-body">Sign in and report from the phone.</p></div>
+<div class="seg rise" style="--i:4"><div class="seg-icon"><x-icon name="Search"></x-icon></div><h3 class="seg-name">Agencies and recruiters</h3><p class="seg-body">Big pools of CVs and documents.</p></div>
+<div class="seg rise" style="--i:5"><div class="seg-icon"><x-icon name="GraduationCap"></x-icon></div><h3 class="seg-name">Schools and NGOs</h3><p class="seg-body">Staff, volunteers and trainings.</p></div>
+</div>
+<div class="banner fragment">
+<p class="banner-tag">WHY NOW</p>
+<p class="banner-text">More branches, a smartphone in every pocket, and Ghana’s Data Protection Act expects staff data to be kept safely.</p>
+</div>
+<aside>Click to bring in “Why now” after the four buyers. The first buyer is an owner or HR manager who already feels the pain: more than about 20 staff, more than one site, or people working in the field. Use the data protection point carefully: it’s a reason to get organised, not a threat.</aside>
+</section>
+<section id="traction" class="ink">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#fbf4e8"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#2b3be5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#2b3be5"/></svg>
+<p class="tag rise" style="--i:0">ALREADY PROVEN</p>
+<h2 class="proof-head rise" style="--i:1">Not a <span class="hl-sun">prototype.</span></h2>
+<p class="proof-sub rise" style="--i:2">The same engine runs The Temple of Charis Worldwide in Accra, every week since October 2026.</p>
+<div class="proof-stats">
+<div class="proof-stat rise" style="--i:3"><p class="proof-num n">300</p><p class="proof-label">people managed in the system</p></div>
+<div class="proof-stat rise" style="--i:4"><p class="proof-num n">200</p><p class="proof-label">check-ins at one multi-day event</p></div>
+<div class="proof-stat rise" style="--i:5"><p class="proof-num n">25</p><p class="proof-label">teams reporting weekly by phone</p></div>
+</div>
+<div class="mods">
+<p class="mod pop" style="--i:6">Phone check-in desk</p>
+<p class="mod pop" style="--i:7">Team reports by PIN</p>
+<p class="mod pop" style="--i:8">Follow-up pipeline</p>
+<p class="mod pop" style="--i:9">Finance tracking</p>
+<p class="mod pop" style="--i:10">Logins sent by email</p>
+</div>
+<aside>The Temple of Charis Worldwide, a church in Accra, has run on this system every week since October 2026: its members, check-in at services and conferences, cell reports, follow-up and finances. The point: this isn’t a prototype. The check-in desk, phone reports, follow-up and finance already run every week; the HR records and documents are built on the same foundation.</aside>
+</section>
+<section id="security" class="ink">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#fbf4e8"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#2b3be5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#2b3be5"/></svg>
+<p class="tag rise" style="--i:0">SECURITY AND DATA PROTECTION</p>
+<h2 class="big rise" style="--i:1">Your staff data, <span class="hl-sun">kept safe.</span></h2>
+<div class="sec-grid">
+<div class="sec rise" style="--i:2"><div class="sec-head"><div class="sec-icon"><x-icon name="Users"></x-icon></div><h3 class="sec-name">Access by role</h3></div><p class="sec-body">Each person sees only what their role allows. CVs, IDs and bank details are for HR only.</p></div>
+<div class="sec rise" style="--i:3"><div class="sec-head"><div class="sec-icon"><x-icon name="Key"></x-icon></div><h3 class="sec-name">Passwords never stored</h3></div><p class="sec-body">Only a scrambled form is kept. Staff set their own through a private, expiring email link.</p></div>
+<div class="sec rise" style="--i:4"><div class="sec-head"><div class="sec-icon"><x-icon name="Lock"></x-icon></div><h3 class="sec-name">Encrypted connections</h3></div><p class="sec-body">Everything travels over secure HTTPS. Sessions sign out on their own after 7 days.</p></div>
+<div class="sec rise" style="--i:5"><div class="sec-head"><div class="sec-icon"><x-icon name="Activity"></x-icon></div><h3 class="sec-name">Activity log</h3></div><p class="sec-body">A record of who changed what, and when, for admins to review.</p></div>
+<div class="sec rise" style="--i:6"><div class="sec-head"><div class="sec-icon"><x-icon name="Database"></x-icon></div><h3 class="sec-name">Backed up daily</h3></div><p class="sec-body">Records live in a managed cloud database, with daily backups.</p></div>
+<div class="sec rise" style="--i:7"><div class="sec-head"><div class="sec-icon"><x-icon name="Verified"></x-icon></div><h3 class="sec-name">Your data stays yours</h3></div><p class="sec-body">Export it any time. Never shared with other clients. Kept in line with Ghana’s Data Protection Act.</p></div>
+</div>
+<aside>Businesses are trusting us with Ghana Card numbers, SSNIT details and bank details, so say this clearly. Every point here is how the system works today: role-based access, passwords stored only in scrambled form, private set-password links, encrypted connections, an activity log and daily backups. Each client’s data is theirs and can be exported. Don’t promise certifications we don’t have.</aside>
+</section>
+<section id="pricing">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#2b3be5"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#fbf4e8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#fbf4e8"/></svg>
+<p class="tag rise" style="--i:0">PRICING</p>
+<h2 class="big rise" style="--i:1">Simple pricing, in cedis.</h2>
+<div class="plans">
+<div class="plan plan-light rise" style="--i:2">
+<h3 class="plan-name">Essentials</h3>
+<p class="plan-for">Up to 50 staff</p>
+<p class="plan-price">2,500</p>
+<p class="plan-unit">GHS a month · 35,000 setup</p>
+<div class="plan-list"><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Staff profiles and documents</p></div><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Daily sign-in</p></div><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Finance and reports</p></div></div>
+</div>
+<div class="plan plan-star pop" style="--i:3">
+<p class="plan-badge">MOST COMPANIES</p>
+<h3 class="plan-name">Standard</h3>
+<p class="plan-for">Up to 150 staff</p>
+<p class="plan-price">5,000</p>
+<p class="plan-unit">GHS a month · 70,000 setup</p>
+<div class="plan-list"><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Everything in Essentials</p></div><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Onboarding checklists</p></div><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Team reports and reminders</p></div></div>
+</div>
+<div class="plan plan-dark rise" style="--i:4">
+<h3 class="plan-name">Custom</h3>
+<p class="plan-for">150+ staff or branches</p>
+<p class="plan-price">8,000+</p>
+<p class="plan-unit">GHS a month · from 120,000 setup</p>
+<div class="plan-list"><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Everything in Standard</p></div><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Custom modules and bulk SMS</p></div><div class="pi"><x-icon name="Check"></x-icon><p class="pi-text">Payroll and accounting links</p></div></div>
+</div>
+</div>
+<p class="fine fade" style="--i:5">Excludes VAT. Monthly fee covers hosting, storage, daily backups, fixes and support. Extra staff GHS 30 each a month.</p>
+<aside>Lead with Standard: it’s where most companies land. Accounts grow as they add staff, branches and modules, and the monthly fee is what keeps the system running and supported. Don’t discount the setup fee to win a first client; offer a discount on the first year’s monthly fee instead.</aside>
+</section>
+<section id="setup" class="tint">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#2b3be5"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#fbf4e8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#fbf4e8"/></svg>
+<p class="tag rise" style="--i:0">WHAT SETUP COVERS</p>
+<h2 class="big rise" style="--i:1">The setup fee gets you <span class="hl-coral">live.</span></h2>
+<div class="setup-grid">
+<div class="step-card rise" style="--i:2"><p class="step-no">1</p><h3 class="step-name">Configuration</h3><p class="step-body">Your departments, branches, roles and who sees what.</p></div>
+<div class="step-card rise" style="--i:3"><p class="step-no">2</p><h3 class="step-name">Your branding</h3><p class="step-body">Your name, logo and colours on the system and its reports.</p></div>
+<div class="step-card rise" style="--i:4"><p class="step-no">3</p><h3 class="step-name">Data migration</h3><p class="step-body">Your staff lists moved in from Excel or paper files.</p></div>
+<div class="step-card rise" style="--i:5"><p class="step-no">4</p><h3 class="step-name">Staff onboarding</h3><p class="step-body">Every employee invited by SMS, and followed up until profiles are complete.</p></div>
+<div class="step-card rise" style="--i:6"><p class="step-no">5</p><h3 class="step-name">Training</h3><p class="step-body">Hands-on sessions for HR, managers and team leaders.</p></div>
+<div class="step-card rise" style="--i:7"><p class="step-no">6</p><h3 class="step-name">Launch support</h3><p class="step-body">We stay on hand through your first weeks live.</p></div>
+</div>
+<aside>The setup fee is the work of getting a company live, not a licence. Walk through it as the steps they’d otherwise do themselves: configuring roles, branding, moving their staff files in, getting every employee to complete their profile, training, and being there for the first weeks. Then the monthly fee keeps it running.</aside>
+</section>
+<section id="gtm" class="cobalt">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#fbf4e8"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#2b3be5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#2b3be5"/></svg>
+<p class="tag rise" style="--i:0">HOW CLIENTS START</p>
+<h2 class="big rise" style="--i:1">Live in <span class="hl-sun">4 to 8 weeks.</span></h2>
+<div class="road">
+<div class="leg in-left" style="--i:2"><div class="leg-bar"></div><p class="leg-when">DAY 1</p><h3 class="leg-name">Demo</h3><p class="leg-body">30 minutes on the live system.</p></div>
+<div class="leg in-left" style="--i:4"><div class="leg-bar"></div><p class="leg-when">WEEK 1</p><h3 class="leg-name">Discovery</h3><p class="leg-body">Roles, documents, onboarding steps.</p></div>
+<div class="leg in-left" style="--i:6"><div class="leg-bar"></div><p class="leg-when">WEEKS 2–5</p><h3 class="leg-name">Setup</h3><p class="leg-body">Their branding, their staff list.</p></div>
+<div class="leg in-left" style="--i:8"><div class="leg-bar"></div><p class="leg-when">WEEKS 5–7</p><h3 class="leg-name">Invite</h3><p class="leg-body">Staff finish profiles by SMS link.</p></div>
+<div class="leg leg-last in-left" style="--i:10"><div class="leg-bar"></div><p class="leg-when">THEN</p><h3 class="leg-name">Live</h3><p class="leg-body">Training, launch, ongoing support.</p></div>
+</div>
+<div class="ways">
+<p class="way pop" style="--i:11">Partner introductions</p>
+<p class="way pop" style="--i:12">Live demos</p>
+<p class="way pop" style="--i:13">Client referrals</p>
+</div>
+<aside>Sales are relationship-led: introductions, a live demo, then a short discovery session. The timeline depends mostly on how many existing staff files the client wants moved in.</aside>
+</section>
+<section id="compare">
+<svg class="brandmark" width="64" height="64" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#2b3be5"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#fbf4e8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#fbf4e8"/></svg>
+<p class="tag rise" style="--i:0">THE ALTERNATIVES</p>
+<h2 class="big rise" style="--i:1">How Teamstead <span class="hl-coral">compares.</span></h2>
+<div class="cg rise" style="--i:2">
+<p class="cg-h cg-first"></p>
+<p class="cg-h">Excel and WhatsApp</p>
+<p class="cg-h">Foreign HR software</p>
+<p class="cg-h">A custom build</p>
+<div class="cg-us cg-us-top fragment" data-fragment-index="1"><svg class="cg-mark" width="44" height="44" viewBox="0 0 40 40" aria-label="Teamstead"><rect width="40" height="40" rx="12" fill="#fbf4e8"/><path d="M8 20.5 20 10l12 10.5" fill="none" stroke="#2b3be5" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="13.5" cy="27.5" r="3.2" fill="#ffc736"/><circle cx="20" cy="25.5" r="3.6" fill="#ff5d3a"/><circle cx="26.5" cy="27.5" r="3.2" fill="#2b3be5"/></svg><p class="cg-us-name">Teamstead</p></div>
+<p class="cg-label">Live in weeks</p>
+<p class="cg-v">Yes</p>
+<p class="cg-v">Partly</p>
+<p class="cg-v">No, months</p>
+<div class="cg-us fragment" data-fragment-index="1"><x-icon name="CheckCircle"></x-icon><p class="cg-us-v">4 to 8 weeks</p></div>
+<p class="cg-label">Ghana Card and SSNIT</p>
+<p class="cg-v">By hand</p>
+<p class="cg-v">Custom fields</p>
+<p class="cg-v">Yes</p>
+<div class="cg-us fragment" data-fragment-index="1"><x-icon name="CheckCircle"></x-icon><p class="cg-us-v">Built in</p></div>
+<p class="cg-label">Staff fill in their own details</p>
+<p class="cg-v">No</p>
+<p class="cg-v">Yes</p>
+<p class="cg-v">Depends</p>
+<div class="cg-us fragment" data-fragment-index="1"><x-icon name="CheckCircle"></x-icon><p class="cg-us-v">Yes</p></div>
+<p class="cg-label">Priced in cedis</p>
+<p class="cg-v">Yes</p>
+<p class="cg-v">Rarely</p>
+<p class="cg-v">Yes</p>
+<div class="cg-us fragment" data-fragment-index="1"><x-icon name="CheckCircle"></x-icon><p class="cg-us-v">Yes</p></div>
+<p class="cg-label">Local support</p>
+<p class="cg-v">None</p>
+<p class="cg-v">Rarely</p>
+<p class="cg-v">Depends</p>
+<div class="cg-us cg-us-bottom fragment" data-fragment-index="1"><x-icon name="CheckCircle"></x-icon><p class="cg-us-v">Yes</p></div>
+</div>
+<aside>Walk through the three alternatives first, then click to bring in the Teamstead column. Be fair to the alternatives. Excel is free and familiar, but nobody owns it. Foreign HR tools are strong but priced in dollars and built for other countries’ paperwork. A custom build fits perfectly but takes months and depends on one developer. Teamstead sits in the middle: ready-made, local, and quick to set up.</aside>
+</section>
+<section id="ask" class="coral">
+<div class="qr-card pop" style="--i:6">
+<img class="qr-img" src="img/demo-qr.png" alt="QR code that opens a WhatsApp chat to book a Teamstead demo">
+<p class="qr-text">Scan to book a demo on WhatsApp</p>
+</div>
+<h2 class="ask-head rise" style="--i:0">Let’s start<br>with three.</h2>
+<div class="asks">
+<div class="ask pop" style="--i:2"><p class="ask-num">3</p><h3 class="ask-name">Pilot companies</h3><p class="ask-body">20 to 150 staff, ready to move their staff files.</p></div>
+<div class="ask pop" style="--i:3"><p class="ask-num">30</p><h3 class="ask-name">Minute demo</h3><p class="ask-body">With the owner or HR lead, on the live system.</p></div>
+<div class="ask pop" style="--i:4"><p class="ask-num">1</p><h3 class="ask-name">Introduction</h3><p class="ask-body">To a business still running staff on paper.</p></div>
+</div>
+<div class="cta-row rise" style="--i:5">
+<p class="cta">Book a 30-minute live demo →</p>
+<p class="contact">Kode Canvas · 026 808 3164 · nketsiahjoshua7@gmail.com</p>
+</div>
+<aside>Close with something small and concrete to say yes to: book a 30-minute live demo, today if possible. The QR code opens a WhatsApp chat with a booking message already typed. Pilot companies help shape the HR features and get the first year’s monthly fee at a discount. Leave your contact details on screen while you take questions.</aside>
+</section>
+</div>
+<div class="bar"><i id="prog"></i></div>
+<div class="hud"><button id="prev" aria-label="Previous">&larr;</button><span id="count">1 / 1</span><button id="next" aria-label="Next">&rarr;</button><button id="fs" aria-label="Full screen">Full screen</button></div>
+<script>
+(function () {
+  // Icons (24px line icons), drawn in the text colour.
+  const I = {
+    Activity: '<path d="M22 12h-4l-3 9L9 3l-3 9H2"/>',
+    Chart: '<path d="M3 3v18h18"/><path d="M8 17V11M13 17V7M18 17v-4"/>',
+    Chat: '<path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>',
+    Check: '<path d="M20 6 9 17l-5-5"/>',
+    CheckCircle: '<circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/>',
+    Clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+    Database: '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/><path d="M3 12c0 1.7 4 3 9 3s9-1.3 9-3"/>',
+    Globe: '<circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/>',
+    GraduationCap: '<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/>',
+    Home: '<path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
+    Key: '<circle cx="7.5" cy="15.5" r="4.5"/><path d="m10.7 12.3 9.8-9.8M17 6l3 3M14 9l2 2"/>',
+    Lock: '<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+    Search: '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',
+    Users: '<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>',
+    Verified: '<path d="M12 2 15 4.5l3.9-.3.9 3.8L23 10l-1.8 3.5.6 3.9-3.8 1L16 21.6 12 20l-4 1.6-2-3.2-3.8-1 .6-3.9L1 10l3.2-2 .9-3.8 3.9.3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/>',
+    Warning: '<path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/>'
+  };
+  document.querySelectorAll("x-icon").forEach((el) => {
+    const p = I[el.getAttribute("name")] || I.Check;
+    el.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + "</svg>";
+  });
+
+  const stage = document.getElementById("stage");
+  const slides = [...stage.children];
+  const steps = slides.map((s) => {
+    const frags = [...s.querySelectorAll(".fragment")];
+    const groups = new Map();
+    frags.forEach((f, i) => { const k = f.dataset.fragmentIndex ?? "i" + i; if (!groups.has(k)) groups.set(k, []); groups.get(k).push(f); });
+    return [...groups.values()];
+  });
+  let cur = 0, step = 0;
+
+  function fit() {
+    const k = Math.min(innerWidth / 1920, innerHeight / 1080);
+    stage.style.transform = `translate(${-960 * k}px, ${-540 * k}px) scale(${k})`;
+  }
+  function countUp(slide) {
+    slide.querySelectorAll(".n").forEach((el) => {
+      const text = el.dataset.final || el.textContent;
+      el.dataset.final = text;
+      const target = parseInt(text.replace(/[^0-9]/g, ""), 10);
+      if (!target) return;
+      const t0 = performance.now(), dur = 1300;
+      const tick = (now) => {
+        const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 3);
+        el.textContent = text.replace(/[0-9,]+/, Math.round(target * e).toLocaleString("en-GB"));
+        if (p < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+  function show(i, fromEnd) {
+    cur = Math.max(0, Math.min(slides.length - 1, i));
+    slides.forEach((s, n) => s.classList.toggle("on", n === cur));
+    const g = steps[cur];
+    step = fromEnd ? g.length : 0;
+    g.forEach((grp, n) => grp.forEach((f) => f.classList.toggle("visible", n < step)));
+    countUp(slides[cur]);
+    document.getElementById("count").textContent = `${cur + 1} / ${slides.length}`;
+    document.getElementById("prog").style.width = ((cur + 1) / slides.length) * 100 + "%";
+    history.replaceState(null, "", "#" + (cur + 1));
+  }
+  function next() {
+    const g = steps[cur];
+    if (step < g.length) { g[step].forEach((f) => f.classList.add("visible")); step++; return; }
+    if (cur < slides.length - 1) show(cur + 1);
+  }
+  function prev() {
+    const g = steps[cur];
+    if (step > 0) { step--; g[step].forEach((f) => f.classList.remove("visible")); return; }
+    if (cur > 0) show(cur - 1, true);
+  }
+  addEventListener("keydown", (e) => {
+    if (["ArrowRight", "ArrowDown", "PageDown", " ", "Enter"].includes(e.key)) { e.preventDefault(); next(); }
+    else if (["ArrowLeft", "ArrowUp", "PageUp", "Backspace"].includes(e.key)) { e.preventDefault(); prev(); }
+    else if (e.key === "Home") show(0);
+    else if (e.key === "End") show(slides.length - 1);
+    else if (e.key === "f" || e.key === "F") toggleFs();
+  });
+  stage.addEventListener("click", (e) => { (e.clientX < innerWidth / 3 ? prev : next)(); });
+  let x0 = null;
+  addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+  addEventListener("touchend", (e) => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) (dx < 0 ? next : prev)(); x0 = null; });
+  function toggleFs() { if (document.fullscreenElement) document.exitFullscreen(); else document.documentElement.requestFullscreen?.().catch(() => {}); }
+  document.getElementById("next").onclick = (e) => { e.stopPropagation(); next(); };
+  document.getElementById("prev").onclick = (e) => { e.stopPropagation(); prev(); };
+  document.getElementById("fs").onclick = (e) => { e.stopPropagation(); toggleFs(); };
+  addEventListener("resize", fit);
+  fit();
+  const start = parseInt(location.hash.slice(1), 10);
+  show(start > 0 ? start - 1 : 0);
+})();
+</script>
+</body>
+</html>
