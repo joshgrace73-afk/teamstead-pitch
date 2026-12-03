@@ -1168,3 +1168,9 @@ h1, h2, h3 {
 .plan-list { gap: 6px; margin-top: 4px; }
 .roi { margin-top: 18px; padding: 12px 22px; }
 .fine { margin: 14px 0 0; }
+
+/* Proof: what the church says */
+.proof-quote { border-left: 6px solid var(--sun); padding: 4px 0 4px 26px; margin: 0 0 34px; max-width: 1450px; }
+.proof-quote-text { font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: 36px; line-height: 1.2; font-weight: 700; margin: 0; color: var(--cream); }
+#traction .proof-sub { margin-bottom: 44px; }
+#traction .proof-stats { margin-bottom: 32px; }
