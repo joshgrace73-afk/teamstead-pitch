@@ -38,6 +38,9 @@ body:hover .hud, .hud:focus-within { opacity: 1; }
 .hud button { font: inherit; color: #fff; background: rgba(255,255,255,.12); border: 0; border-radius: 10px; padding: 8px 12px; cursor: pointer; }
 .hud button:hover { background: rgba(255,255,255,.22); }
 .hud button:focus-visible { outline: 2px solid #ffc736; outline-offset: 2px; }
+.turn { position: fixed; left: 50%; bottom: 22px; transform: translateX(-50%); z-index: 12; display: none; align-items: center; gap: 10px; padding: 10px 14px 10px 16px; border-radius: 14px; background: rgba(251,244,232,.95); color: #120e24; font: 600 14px "DM Sans", system-ui, sans-serif; box-shadow: 0 10px 30px rgba(0,0,0,.35); max-width: calc(100vw - 32px); }
+.turn button { font: inherit; border: 0; background: #120e24; color: #fff; border-radius: 9px; padding: 6px 10px; cursor: pointer; }
+@media (orientation: portrait) and (max-width: 700px) { .turn.show { display: flex; } }
 @media (prefers-reduced-motion: reduce) { #stage * { animation: none !important; transition: none !important; } }
 </style>
 </head>
@@ -61,7 +64,7 @@ body:hover .hud, .hud:focus-within { opacity: 1; }
 <p class="cv-pill pop" style="--i:6">Operations</p>
 <p class="cv-pill pop" style="--i:7">Finance</p>
 </div>
-<p class="cover-contact rise" style="--i:8">Kode Canvas 0268083164 nketsiahjoshua7@gmail.com</p>
+<p class="cover-contact rise" style="--i:8">Kode Canvas · 026 808 3164 · nketsiahjoshua7@gmail.com</p>
 </div>
 <aside>Open with the one line: Teamstead is more than HR. It keeps your people, their documents and attendance, your team reports and your finances in one place, and staff fill in their own details from their phones. HR is where most clients start; the rest is why they stay. Behind you is the product: the manager’s dashboard and what an employee sees on their phone each morning. The company and names on the screens are samples.</aside>
 </section>
@@ -412,6 +415,7 @@ body:hover .hud, .hud:focus-within { opacity: 1; }
 </section>
 </div>
 <div class="bar"><i id="prog"></i></div>
+<div class="turn" id="turn"><span>&#8635; Turn your phone sideways for the best view</span><button type="button" id="turnOk">OK</button></div>
 <div class="hud"><button id="prev" aria-label="Previous">&larr;</button><span id="count">1 / 1</span><button id="next" aria-label="Next">&rarr;</button><button id="fs" aria-label="Full screen">Full screen</button></div>
 <script>
 (function () {
@@ -440,7 +444,16 @@ body:hover .hud, .hud:focus-within { opacity: 1; }
   });
 
   const stage = document.getElementById("stage");
+  // The short version (/short): six slides for a five-minute meeting.
+  const SHORT = ["cover", "problem", "tour", "traction", "pricing", "ask"];
+  const isShort = /\/short\/?$/.test(location.pathname) || new URLSearchParams(location.search).has("short");
+  if (isShort) {
+    [...stage.children].forEach((s) => { if (!SHORT.includes(s.id)) s.remove(); });
+    document.title = "Teamstead · Pitch (short)";
+  }
   const slides = [...stage.children];
+  try { if (!sessionStorage.getItem("turnSeen")) document.getElementById("turn").classList.add("show"); } catch (e) { document.getElementById("turn").classList.add("show"); }
+  document.getElementById("turnOk").onclick = (e) => { e.stopPropagation(); document.getElementById("turn").classList.remove("show"); try { sessionStorage.setItem("turnSeen", "1"); } catch (err) {} };
   const steps = slides.map((s) => {
     const frags = [...s.querySelectorAll(".fragment")];
     const groups = new Map();
