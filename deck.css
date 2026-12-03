@@ -1174,3 +1174,8 @@ h1, h2, h3 {
 .proof-quote-text { font-family: 'Bricolage Grotesque', Arial, sans-serif; font-size: 36px; line-height: 1.2; font-weight: 700; margin: 0; color: var(--cream); }
 #traction .proof-sub { margin-bottom: 44px; }
 #traction .proof-stats { margin-bottom: 32px; }
+
+/* Proof: the Senior Pastor's quote (replaces the module chips). */
+#traction .proof-quote { margin: 0; max-width: 1560px; }
+#traction .proof-quote-text { font-size: 34px; line-height: 1.25; }
+.proof-quote-by { font-size: 26px; font-weight: 700; margin: 14px 0 0; color: var(--sun); }
